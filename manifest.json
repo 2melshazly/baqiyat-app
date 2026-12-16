@@ -1,0 +1,26 @@
+{
+  "name": "الباقيات",
+  "short_name": "الباقيات",
+  "description": "أثرٌ يبقى بإذن الله — القرآن والحديث والأذكار ومواقيت الصلاة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1713",
+  "theme_color": "#0a1713",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
