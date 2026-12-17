@@ -24,6 +24,12 @@ jobs:
           cp index.html manifest.json sw.js icon.svg build-config.js www/
           if [ -f adhan.mp3 ]; then cp adhan.mp3 www/; echo 'window.BAQIYAT_HAS_ADHAN=true;' > www/build-config.js; else echo 'window.BAQIYAT_HAS_ADHAN=false;' > www/build-config.js; fi
           if [ -f adhan-fajr.mp3 ]; then cp adhan-fajr.mp3 www/; fi
+      - name: بيانات القرآن والتفسير للعمل بدون إنترنت
+        run: |
+          mkdir -p www/data
+          curl -fsSL --retry 3 https://api.alquran.cloud/v1/quran/quran-uthmani -o www/data/quran-uthmani.json
+          curl -fsSL --retry 3 https://api.alquran.cloud/v1/quran/ar.muyassar -o www/data/quran-muyassar.json
+          ls -la www/data
       - run: npx cap add android
       - run: bash scripts/setup-android.sh
       - name: الأيقونة
